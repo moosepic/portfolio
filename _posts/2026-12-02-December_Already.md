@@ -1,5 +1,5 @@
 ---
-title: "Been a Minute"
+title: "December Already?"
 tags: [notes]
 ---
 <div class="about-copy" markdown="1">
